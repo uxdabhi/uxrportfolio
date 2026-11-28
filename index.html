@@ -22,7 +22,11 @@
   .talk-link:hover{color:#0E7C86; text-decoration-color:#0E7C86;}
   .inline-icon{display:inline-block; width:1.35em; height:0.9em; vertical-align:-0.08em; border-radius:2px; box-shadow:0 0 0 1px rgba(21,23,27,0.12); margin-left:2px;}
   .inline-icon[aria-hidden="true"]{width:1em; height:1em; vertical-align:-0.15em; box-shadow:none; margin:0 1px 0 0;}
+  .company-logo{display:block; width:auto; filter:grayscale(1); opacity:0.7; transition:filter 0.2s ease, opacity 0.2s ease;}
+  .company-logo:hover{filter:none; opacity:1;}
   @media (max-width:900px){
+    .logo-row{gap:18px 32px !important;}
+    .logo-row > div:first-child{flex-basis:100%;}
     .container{padding:0 20px !important;}
     section{padding:56px 0 !important;}
     .nav-row{padding:14px 20px !important;}
@@ -77,7 +81,15 @@
         </div>
       </div>
 
-      <div class="stats-grid" style="display:grid; grid-template-columns:repeat(4,1fr); border-top:1px solid #DEDED6; border-bottom:1px solid #DEDED6; margin-top:56px;">
+      <div class="logo-row" style="margin-top:56px; display:flex; align-items:center; gap:20px 48px; flex-wrap:wrap;">
+        <div style="font-size:13px; color:#0E7C86; font-family:'IBM Plex Mono', monospace;">WORKED WITH</div>
+        <img class="company-logo" src="images/logo-meta-mark.png" alt="Meta" style="height:24px;">
+        <img class="company-logo" src="images/logo-servicenow-mark.png" alt="ServiceNow" style="height:19px;">
+        <img class="company-logo" src="images/logo-kpit-mark.png" alt="KPIT" style="height:22px;">
+        <img class="company-logo" src="images/logo-tcs-mark.png" alt="Tata Consultancy Services" style="height:32px;">
+      </div>
+
+      <div class="stats-grid" style="display:grid; grid-template-columns:repeat(4,1fr); border-top:1px solid #DEDED6; border-bottom:1px solid #DEDED6; margin-top:28px;">
         <div style="padding:26px 24px; border-right:1px solid #DEDED6;"><div style="font-family:'IBM Plex Mono', monospace; font-size:26px; color:#152238;">14+</div><div style="font-size:13px; color:#54585F; margin-top:6px;">Years in UX research</div></div>
         <div style="padding:26px 24px; border-right:1px solid #DEDED6;"><div style="font-family:'IBM Plex Mono', monospace; font-size:26px; color:#152238;">$35M+</div><div style="font-size:13px; color:#54585F; margin-top:6px;">Verified business impact</div></div>
         <div style="padding:26px 24px; border-right:1px solid #DEDED6;"><div style="font-family:'IBM Plex Mono', monospace; font-size:26px; color:#152238;">35+</div><div style="font-size:13px; color:#54585F; margin-top:6px;">Production code changes shipped</div></div>
@@ -130,19 +142,19 @@
         </div>
         <div>
           <div style="border-left:2px solid #0E7C86; padding-left:18px; margin-bottom:22px;">
-            <div style="font-family:'IBM Plex Mono', monospace; font-size:22px; color:#152238;">2022</div>
+            <div style="display:flex; align-items:center; gap:16px;"><div style="font-family:'IBM Plex Mono', monospace; font-size:22px; color:#152238;">2022</div><img class="company-logo" src="images/logo-meta-mark.png" alt="Meta" style="height:18px;"></div>
             <div style="font-size:14px; color:#54585F; margin-top:4px;">Joined Meta, London — Staff UXR, Enterprise Supply Chain</div>
           </div>
           <div style="border-left:2px solid #0E7C86; padding-left:18px; margin-bottom:22px;">
-            <div style="font-family:'IBM Plex Mono', monospace; font-size:22px; color:#152238;">2020</div>
+            <div style="display:flex; align-items:center; gap:16px;"><div style="font-family:'IBM Plex Mono', monospace; font-size:22px; color:#152238;">2020</div><img class="company-logo" src="images/logo-servicenow-mark.png" alt="ServiceNow" style="height:14px;"></div>
             <div style="font-size:14px; color:#54585F; margin-top:4px;">First UXR for ServiceNow's India dev center — owned Workforce Optimization suite</div>
           </div>
           <div style="border-left:2px solid #0E7C86; padding-left:18px; margin-bottom:22px;">
-            <div style="font-family:'IBM Plex Mono', monospace; font-size:22px; color:#152238;">2018</div>
+            <div style="display:flex; align-items:center; gap:16px;"><div style="font-family:'IBM Plex Mono', monospace; font-size:22px; color:#152238;">2018</div><img class="company-logo" src="images/logo-kpit-mark.png" alt="KPIT" style="height:16px;"></div>
             <div style="font-size:14px; color:#54585F; margin-top:4px;">First professional UXR at KPIT — built research culture from zero</div>
           </div>
           <div style="border-left:2px solid #0E7C86; padding-left:18px; margin-bottom:0;">
-            <div style="font-family:'IBM Plex Mono', monospace; font-size:22px; color:#152238;">2012</div>
+            <div style="display:flex; align-items:center; gap:16px;"><div style="font-family:'IBM Plex Mono', monospace; font-size:22px; color:#152238;">2012</div><img class="company-logo" src="images/logo-tcs-mark.png" alt="Tata Consultancy Services" style="height:24px;"></div>
             <div style="font-size:14px; color:#54585F; margin-top:4px;">Started in UX at TCS, Mumbai/Pune — Banking &amp; Finance research</div>
           </div>
         </div>
